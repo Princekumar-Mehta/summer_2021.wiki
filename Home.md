@@ -1,0 +1,25 @@
+Welcome to the summer_2021 wiki!
+
+Project Name: GPM - Group Progress Manager
+
+
+We have used html and css for front-end and php as beck-end scripting language. 
+
+Purpose of this project:
+GPM can be used to manage the progress of group working on a specific project. This can be used by companies dealing with group projects and or students working on some assignments.
+
+There are main two actors:
+1. Admin 2. User
+
+Admin can create, update and delete accounts for users. 
+Here users are people working on the actual project.
+Users can have any of these two roles: Team Member or Team Leader.
+
+Each group will be assigned with some unique group number.
+
+Team Member can add the completed tasks to give update to other people. They can even message to each other personally and can read announcements which will be common for whole group.
+
+Team Leader will have all the functions that a team member have but other than that Leader will have ability to make the announcements. 
+
+These are some of the screenshots of the same.
+
