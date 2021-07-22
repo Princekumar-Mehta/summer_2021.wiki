@@ -10,8 +10,7 @@ GPM can be used to manage the progress of group working on a specific project. T
 
 There are main two actors:
 1. Admin 2. User
-
-https://github.com/Princekumar-Mehta/summer_2021/blob/d066e476bb75bc7e1dcc8af4cc41798aa8d6c02b/screenshots/Screenshot%20(992)%20-%20Copy.png
+![](https://github.com/Princekumar-Mehta/summer_2021/blob/d066e476bb75bc7e1dcc8af4cc41798aa8d6c02b/screenshots/Screenshot%20(992)%20-%20Copy.png)
 Admin can create, update and delete accounts for users. 
 Here users are people working on the actual project.
 Users can have any of these two roles: Team Member or Team Leader.
