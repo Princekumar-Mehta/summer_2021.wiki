@@ -1,7 +1,7 @@
 Welcome to the summer_2021 wiki!
 
 Project Name: GPM - Group Progress Manager
-
+You can download source code from code section.
 
 We have used html and css for front-end and php as beck-end scripting language. 
 
