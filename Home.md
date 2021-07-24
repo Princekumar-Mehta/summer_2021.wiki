@@ -1,8 +1,8 @@
 Welcome to the summer_2021 wiki!
 
 Project Name: GPM - Group Progress Manager<br />
-You can download source code from code section.<br />
-As of now I haven't provided sql code but you can create tables according to requirement of the code.<br />
+You can download source code for from code section.<br />
+
 
 We have used html and css for front-end and php as beck-end scripting language. <br />
 
